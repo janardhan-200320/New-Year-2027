@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10090d">
+    <meta name="description" content="A little New Year surprise, made with love.">
+    <title>For You, Always — New Year 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="cinematic-mode">
+    <div class="loader" id="loader" aria-label="Loading your surprise">
+      <span class="loader-heart" aria-hidden="true">♥</span>
+      <span class="loader-caption">made with love</span>
+    </div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+    <div class="ambient" id="ambient" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Back to the beginning">for you, <i>always</i></a>
+      <span class="topbar-date">A little story · 2027</span>
+      <a class="sound-toggle" href="#music" aria-label="Go to music player">♪ <span>our song</span></a>
+    </header>
+
+    <main>
+      <section class="hero scene" id="home" aria-labelledby="hero-title">
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <div class="hero-center">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> A NEW YEAR, A LITTLE LOVE NOTE <span class="eyebrow-line"></span></p>
+          <span class="hero-heart" aria-hidden="true">♡</span>
+          <h1 id="hero-title">Hey, <em>beautiful.</em></h1>
+          <p class="hero-subtitle">I made something special for you<span class="rose-dot">.</span></p>
+          <button class="pill-button hero-button" id="open-surprise" type="button">
+            <span>Open your surprise</span><span class="button-sparkle" aria-hidden="true">✦</span>
+          </button>
+          <p class="hero-footnote">best experienced with the sound on</p>
+        </div>
+        <div class="hero-bottom">
+          <span>01 — A YEAR IN US</span>
+          <button class="scroll-cue" id="hero-next" type="button" aria-label="Begin the story"><span></span></button>
+          <span>A LITTLE STORY IN MOTION</span>
+        </div>
+      </section>
+
+      <section class="opening section-pad" id="beginning">
+        <div class="opening-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> BEFORE THE COUNTDOWN</p>
+          <h2>Some years are good.<br><em>Some have you in them.</em></h2>
+          <p class="quiet-copy">And somehow, those are the ones I want to keep forever.</p>
+        </div>
+        <div class="opening-image reveal">
+          <img src="../images/DSC_0333.JPG" alt="A favorite moment together" fetchpriority="high">
+          <span class="image-index">A MEMORY TO KEEP <b>♡</b></span>
+        </div>
+        <div class="opening-stamp" aria-hidden="true">US<br><span>✳</span><br>ALWAYS</div>
+      </section>
+
+      <section class="gallery-section section-pad" id="memories">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> LITTLE MOMENTS, BIG FEELINGS</p>
+          <h2>A year that looked<br><em>a little like us.</em></h2>
+          <p class="quiet-copy">Tap any photo to step back into it.</p>
+        </div>
+        <div class="photo-grid" id="photo-grid" aria-label="Our photo memories"></div>
+        <div class="gallery-controls">
+          <button class="gallery-arrow" id="photo-prev" type="button" aria-label="Previous memory">‹</button>
+          <span id="photo-count" aria-live="polite">01 / 19</span>
+          <button class="gallery-arrow" id="photo-next" type="button" aria-label="Next memory">›</button>
+        </div>
+        <div class="gallery-note reveal"><span>01 — 19</span><span>MY FAVORITE PLACES ARE BESIDE YOU</span><span>♡</span></div>
+      </section>
+
+      <section class="memory-film" id="film" aria-label="A favorite moment">
+        <img id="parallax-photo" src="../images/WhatsApp Image 2026-12-31 at 18.16.49.jpeg" alt="A favorite photo from our memories" loading="lazy">
+        <div class="memory-film-shade" aria-hidden="true"></div>
+        <div class="memory-film-caption reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> OF ALL THE YEARS <span class="eyebrow-line"></span></p>
+          <h2>My favorite one<br><em>has you in it.</em></h2>
+          <span>♡</span>
+        </div>
+      </section>
+
+      <section class="quote-scene quote-one section-pad">
+        <div class="quote-backdrop" aria-hidden="true"></div>
+        <div class="quote-content reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p class="eyebrow">MY FAVORITE KIND OF MAGIC</p>
+          <h2 data-message-index="0"></h2>
+          <span class="quote-rule"></span>
+        </div>
+        <span class="scene-number">02 / 05</span>
+      </section>
+
+      <section class="portrait-story section-pad">
+        <div class="portrait-frame reveal">
+          <img src="../images/IMG-20260702-WA0047.jpg" alt="One of the many reasons I smile" loading="lazy">
+          <div class="portrait-caption"><span>MY PERSON</span><span>♡</span></div>
+        </div>
+        <div class="portrait-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE LITTLE THINGS</p>
+          <h2>You make ordinary<br>feel <em>like a movie.</em></h2>
+          <p class="quiet-copy">The laughs that last too long. The glances that say everything. The quiet moments that somehow become my favorites.</p>
+          <span class="handwritten">and I'd choose them all again.</span>
+        </div>
+      </section>
+
+      <section class="quote-scene quote-two section-pad">
+        <div class="quote-content reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p class="eyebrow">A THING I HOPE YOU KNOW</p>
+          <h2 data-message-index="1"></h2>
+          <span class="quote-rule"></span>
+        </div>
+        <span class="scene-number">03 / 05</span>
+      </section>
+
+      <section class="new-year section-pad" id="new-year">
+        <div class="sparkle-field" id="sparkle-field" aria-hidden="true"></div>
+        <div class="new-year-content">
+          <p class="eyebrow reveal"><span class="eyebrow-line"></span> A NEW CHAPTER BEGINS <span class="eyebrow-line"></span></p>
+          <div class="count-lines">
+            <p class="count-line reveal">365 <em>new days...</em></p>
+            <p class="count-line reveal">12 <em>new months...</em></p>
+            <p class="count-line reveal">one person I want beside me...</p>
+          </div>
+          <div class="you-reveal reveal"><span>YOU</span><i>♥</i></div>
+          <h2 class="new-year-title reveal">Happy New Year<br><em>2027, my love.</em></h2>
+          <p class="new-year-note reveal">Here’s to every little thing we haven’t done yet.</p>
+          <span class="champagne" aria-hidden="true">✦ &nbsp; ✧ &nbsp; ✦</span>
+        </div>
+      </section>
+
+      <section class="quote-scene quote-three section-pad">
+        <div class="quote-content reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p class="eyebrow">MY NEW YEAR WISH</p>
+          <h2 data-message-index="2"></h2>
+          <span class="quote-rule"></span>
+        </div>
+        <span class="scene-number">04 / 05</span>
+      </section>
+
+      <section class="letter-section section-pad" id="letter">
+        <div class="letter-intro reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> SOMETHING JUST FOR YOU</p>
+          <h2>A little letter<br><em>from my heart.</em></h2>
+          <p class="quiet-copy">No rush. This one's meant to be read slowly.</p>
+        </div>
+        <button class="envelope reveal" id="open-letter" type="button" aria-expanded="false" aria-controls="letter-paper">
+          <span class="envelope-seal" aria-hidden="true">♡</span>
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="envelope-body" aria-hidden="true"></span>
+          <span class="envelope-label">A little letter for you <b>✦</b></span>
+          <span class="envelope-hint">tap to open</span>
+        </button>
+        <article class="letter-paper" id="letter-paper" aria-live="polite">
+          <div class="paper-top">TO MY FAVORITE PERSON <span>♡</span></div>
+          <p class="letter-text" id="letter-text"></p>
+          <div class="paper-signoff">forever yours <i>♡</i></div>
+        </article>
+      </section>
+
+      <section class="quote-scene quote-four section-pad">
+        <div class="quote-content reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p class="eyebrow">IF I COULD SAY IT A MILLION WAYS</p>
+          <h2 data-message-index="3"></h2>
+          <span class="quote-rule"></span>
+        </div>
+        <span class="scene-number">05 / 05</span>
+      </section>
+
+      <section class="final-scene section-pad" id="the-end">
+        <div class="final-glow" aria-hidden="true"></div>
+        <div class="final-content reveal">
+          <p class="eyebrow">ONE LAST THING...</p>
+          <span class="final-heart" aria-hidden="true">♥</span>
+          <h2>If I could choose one person to start every new year with,<br><em>I would choose you. Every single time.</em></h2>
+          <p class="final-signoff">Happy 2027, my love.</p>
+          <button class="pill-button replay-button" id="replay" type="button"><span>Replay our memories</span><span aria-hidden="true">↻</span></button>
+        </div>
+        <footer class="footer"><span>MADE WITH ALL MY LOVE</span><span>31 · 12 · 2026</span><span>♡</span></footer>
+      </section>
+    </main>
+
+    <nav class="reel-navigation" aria-label="Story navigation">
+      <button class="reel-arrow" id="scene-prev" type="button" aria-label="Previous scene">←</button>
+      <div class="reel-status" aria-live="polite">
+        <span class="reel-count" id="scene-count">01 / 12</span>
+        <span class="reel-title" id="scene-title">A little surprise</span>
+      </div>
+      <button class="reel-autoplay love-featured" id="reel-autoplay" type="button" aria-pressed="false">
+        <span class="love-popup" aria-hidden="true"><i>♥ ♡ ♥ ♡</i><b>A little film, just for you</b><i>♡ ♥ ♡ ♥</i></span>
+        <span class="reel-autoplay-icon" aria-hidden="true">▶</span>
+        <span class="reel-autoplay-label">Play film</span>
+      </button>
+    </nav>
+    <button class="reel-next" id="scene-next" type="button"><span>Continue</span><b aria-hidden="true">→</b></button>
+
+    <aside class="music-player" id="music" aria-label="Music player">
+      <button class="music-play" id="music-play" type="button" aria-label="Play music"><span class="play-icon">▶</span></button>
+      <div class="music-info">
+        <span class="music-label">NOW PLAYING</span>
+        <span class="music-track" id="music-track">Phir Kabhi</span>
+      </div>
+      <div class="music-wave" id="music-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <button class="music-mute" id="music-mute" type="button" aria-label="Mute music">♪</button>
+      <div class="music-progress"><span id="music-progress"></span></div>
+      <audio id="audio" preload="metadata" loop></audio>
+    </aside>
+
+    <div class="photo-viewer" id="photo-viewer" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+      <button class="viewer-close" id="viewer-close" type="button" aria-label="Close photo viewer">×</button>
+      <button class="viewer-nav viewer-prev" id="viewer-prev" type="button" aria-label="Previous photo">‹</button>
+      <figure><img id="viewer-image" src="" alt=""><figcaption id="viewer-caption"></figcaption></figure>
+      <button class="viewer-nav viewer-next" id="viewer-next" type="button" aria-label="Next photo">›</button>
+    </div>
+    <canvas class="fireworks" id="fireworks" aria-hidden="true"></canvas>
+  </body>
+</html>
